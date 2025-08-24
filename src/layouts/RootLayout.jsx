@@ -5,7 +5,7 @@ import Footer from "../shared/Footer/Footer";
 
 const RootLayout = () => {
   return (
-    <div className="bg-white">
+    <div className="">
       <Navbar />
       <div className=" min-h-[calc(100vh-68px)]">
         <Outlet />
